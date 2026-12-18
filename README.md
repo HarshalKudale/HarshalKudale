@@ -1,26 +1,112 @@
-<h1 align="center">Hi 👋, I'm Harshal Kudale</h1>
-<h3 align="center">A fullStack developer from India. I like to code. When I am not coding I am gaming.</h3>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0e75b6,100:7b2ff7&height=200&section=header&text=Harshal%20Kudale&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=full-stack%20dev%20%7C%20tool%20builder%20%7C%20gamer&descAlignY=58&descSize=18&animation=fadeIn" alt="Harshal Kudale banner" />
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=harshalkudale&label=Profile%20views&color=0e75b6&style=flat" alt="harshalkudale" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=harshalkudale" alt="harshalkudale" /></a> </p>
-
-- 🤔 One suggestion **Please do not reinvent the wheel unless you have better wheel idea.**
-
-- 📫 How to reach me **incognitomail@duck.com**
-
-- ⚡ Fun fact **You don't have to remember syntax as long as you know the logic and how to google things.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/harshalftw" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="harshalkudale" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/harshalkudale" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="harshalkudale" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://github.com/harshalkudale">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=640&lines=%24+whoami+%E2%86%92+Harshal+Kudale;Full-stack+dev+from+India+%F0%9F%87%AE%F0%9F%87%B3;Building+tools+for+devs+%26+AI+agents;Don't+reinvent+the+wheel...;...unless+you+have+a+better+wheel+%F0%9F%9B%9E;Currently%3A+Level+up+in+progress+%F0%9F%8E%AE" alt="Typing animation" />
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://www.elastic.co/kibana" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elasticco_kibana/elasticco_kibana-icon.svg" alt="kibana" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.rabbitmq.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="rabbitMQ" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://harshalkudale.com"><img src="https://img.shields.io/badge/WEBSITE-harshalkudale.com-00e5ff?style=for-the-badge&logo=googlechrome&logoColor=black&labelColor=0d1117" alt="Website" /></a>
+  <a href="https://linkedin.com/in/harshalkudale"><img src="https://img.shields.io/badge/LINKEDIN-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/harshalftw"><img src="https://img.shields.io/badge/X-@harshalftw-ffffff?style=for-the-badge&logo=x&logoColor=white&labelColor=0d1117" alt="X" /></a>
+  <a href="mailto:incognitomail@duck.com"><img src="https://img.shields.io/badge/MAIL-ping_me-DE5833?style=for-the-badge&logo=duckduckgo&logoColor=white&labelColor=0d1117" alt="Email" /></a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=harshalkudale&show_icons=true&locale=en&layout=compact" alt="harshalkudale" /></p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=harshalkudale&label=PLAYERS%20VISITED&color=7b2ff7&style=for-the-badge" alt="Profile views" />
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=harshalkudale&show_icons=true&locale=en" alt="harshalkudale" /></p>
+---
 
+## 🕹️ `PLAYER_CARD.js`
+
+```js
+const harshal = {
+  class:     "Full-Stack Developer",
+  origin:    "India 🇮🇳",
+  base:      "Pune",
+  mainQuest: ["ship dev tools", "build in public", "open source it all"],
+  sideQuest: "gaming (when the compiler isn't looking)",
+  weapons:   ["Java", "JavaScript", "React", "Rust"],
+  superpower: () => "knows the logic, googles the syntax",
+  motto:     "Don't reinvent the wheel unless you have a better wheel idea.",
+  status:    "compiling... ☕"
+};
+```
+
+> 💡 **Pro tip from the dev:** you don't have to memorize syntax as long as you know the logic and how to google things.
+
+---
+
+## 🗺️ `QUEST_LOG.md`
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>⚔️ <a href="https://bifurc.app">Bifurc</a></h3>
+      <img src="https://img.shields.io/badge/STATUS-LIVE_%26_OPEN_SOURCE-00e676?style=flat-square&labelColor=0d1117" alt="status" /><br/>
+      <img src="https://img.shields.io/badge/BUILT_WITH-Rust-dea584?style=flat-square&logo=rust&logoColor=white&labelColor=0d1117" alt="Rust" />
+      <p>API toolbox with proxy mocking, HTTPS interception and header manipulation.<br/><br/>
+      <b>Boss fight:</b> make AI agents better at API testing than raw <code>curl</code>.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>📮 <a href="https://postsink.com">PostSink</a></h3>
+      <img src="https://img.shields.io/badge/STATUS-LAUNCHING-ffab00?style=flat-square&labelColor=0d1117" alt="status" /><br/>
+      <img src="https://img.shields.io/badge/BUILT_ON-Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white&labelColor=0d1117" alt="Cloudflare" />
+      <p>An inbox for incoming POST requests. Forms and webhooks land here, then get relayed to your phone, chat or email.<br/><br/>
+      <b>Boss fight:</b> zero backend required.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🍷 <a href="https://github.com/HarshalKudale/GraphWine">GraphWine</a></h3>
+      <img src="https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-7b2ff7?style=flat-square&labelColor=0d1117" alt="status" /><br/>
+      <img src="https://img.shields.io/badge/TYPE-Node_Graph-00e5ff?style=flat-square&labelColor=0d1117" alt="node graph" />
+      <p>Node-based function and flow visualizer for backend services. Agents use it to find code fast and run impact analysis.<br/><br/>
+      <b>Boss fight:</b> know what breaks <i>before</i> you change it.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🎒 `LOADOUT`
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,js,react,rust,mongodb,oracle,rabbitmq,jenkins,kibana,linux,git&perline=11" alt="Tech stack" />
+</p>
+
+---
+
+## 📈 `STATS.exe`
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=harshalkudale&show_icons=true&theme=radical&hide_border=true&count_private=true&title_color=00e5ff&icon_color=7b2ff7" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshalkudale&layout=compact&theme=radical&hide_border=true&title_color=00e5ff" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=harshalkudale&theme=radical&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=harshalkudale&theme=radical&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub trophies" /></a>
+</p>
+
+---
+
+## 📡 `CONTACT.sh`
+
+```bash
+$ ping harshal
+> PING incognitomail@duck.com: replies within a few respawns
+
+$ open https://harshalkudale.com
+> loading portfolio... done ✔
+```
+
+<p align="center">
+  <b>🎮 Press START to collaborate 🎮</b><br/>
+  <sub>Got a cool idea, a bug, or a co-op quest? My inbox is open.</sub>
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7b2ff7,50:0e75b6,100:0d1117&height=120&section=footer" alt="footer" />
