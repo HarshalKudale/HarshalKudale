@@ -1,5 +1,4 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0e75b6,100:7b2ff7&height=200&section=header&text=Harshal%20Kudale&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=full-stack%20dev%20%7C%20tool%20builder%20%7C%20gamer&descAlignY=58&descSize=18&animation=fadeIn" alt="Harshal Kudale banner" />
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0e75b6,100:7b2ff7&height=200&section=header&text=Harshal%20Kudale&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=senior%20full-stack%20%26%20systems%20engineer%20%7C%20tool%20builder%20%7C%20gamer&descAlignY=58&descSize=17&animation=fadeIn" alt="Harshal Kudale banner" />
 
 <p align="center">
   <a href="https://github.com/harshalkudale">
