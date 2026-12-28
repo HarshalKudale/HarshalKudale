@@ -7,6 +7,8 @@
   <a href="https://www.linkedin.com/in/harshalkudale/"><img src="https://img.shields.io/badge/LinkedIn-connect-ffc21a?style=for-the-badge&labelColor=161617" alt="LinkedIn" /></a>
   <a href="https://twitter.com/harshalftw"><img src="https://img.shields.io/badge/X-@harshalftw-ffc21a?style=for-the-badge&labelColor=161617" alt="X" /></a>
   <a href="mailto:contact@harshalkudale.com"><img src="https://img.shields.io/badge/Email-say_hi-ffc21a?style=for-the-badge&labelColor=161617" alt="Email" /></a>
+  <a href="https://ko-fi.com/codewrath"><img src="https://img.shields.io/badge/Ko--fi-buy_me_a_coffee-ffc21a?style=for-the-badge&labelColor=161617" alt="Buy me a coffee on Ko-fi" /></a>
+  <a href="https://github.com/sponsors/HarshalKudale"><img src="https://img.shields.io/badge/GitHub-sponsor-ffc21a?style=for-the-badge&labelColor=161617" alt="Sponsor on GitHub" /></a>
 </p>
 
 I'm a full-stack engineer in Pune, India. By day I build backend systems and the interfaces on top of them. The rest of the time I make open-source developer tools that run on your own machine or in your own cloud account.
