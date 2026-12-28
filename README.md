@@ -11,6 +11,8 @@
   <a href="https://linkedin.com/in/harshalkudale"><img src="https://img.shields.io/badge/LINKEDIN-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn" /></a>
   <a href="https://twitter.com/harshalftw"><img src="https://img.shields.io/badge/X-@harshalftw-ffffff?style=for-the-badge&logo=x&logoColor=white&labelColor=0d1117" alt="X" /></a>
   <a href="mailto:incognitomail@duck.com"><img src="https://img.shields.io/badge/MAIL-ping_me-DE5833?style=for-the-badge&logo=duckduckgo&logoColor=white&labelColor=0d1117" alt="Email" /></a>
+  <a href="https://ko-fi.com/codewrath"><img src="https://img.shields.io/badge/KO--FI-buy_me_a_coffee-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white&labelColor=0d1117" alt="Buy me a coffee on Ko-fi" /></a>
+  <a href="https://github.com/sponsors/HarshalKudale"><img src="https://img.shields.io/badge/GITHUB-sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=0d1117" alt="Sponsor on GitHub" /></a>
   <img src="https://komarev.com/ghpvc/?username=harshalkudale&label=PLAYERS&color=7b2ff7&style=for-the-badge" alt="Profile views" />
 </p>
 
